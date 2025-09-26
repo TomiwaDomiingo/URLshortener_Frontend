@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Register - URL Shortener</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="../static/style.css" rel="stylesheet">
+</head>
+<body>
+  <h1>Register</h1>
+  <form id="registerForm" class="form">
+    <label for="regUsername">Username</label>
+    <input id="regUsername" name="username" type="text" required>
+
+    <label for="regEmail">Email</label>
+    <input id="regEmail" name="email" type="email" required>
+
+    <label for="regPassword">Password</label>
+    <input id="regPassword" name="password" type="password" required>
+
+    <button type="submit">Create Account</button>
+  </form>
+
+  <div id="registerMessage" class="message"></div>
+
+  <p class="links">
+    <a href="./login.html">Already have an account? Login</a>
+    <a href="./welcome.html">Back to Welcome</a>
+  </p>
+
+  <script src="../scripts/main.js"></script>
+</body>
+</html>

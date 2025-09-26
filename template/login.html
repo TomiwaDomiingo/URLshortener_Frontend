@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Login - URL Shortener</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="../static/style.css" rel="stylesheet">
+</head>
+<body>
+  <h1>Login</h1>
+  <form id="loginForm" class="form">
+    <label for="loginEmail">Email</label>
+    <input id="loginEmail" name="email" type="email" required>
+
+    <label for="loginPassword">Password</label>
+    <input id="loginPassword" name="password" type="password" required>
+
+    <button type="submit">Login</button>
+  </form>
+
+  <div id="loginMessage" class="message"></div>
+
+  <p class="links">
+    <a href="./register.html">Create an account</a>
+    <a href="./welcome.html">Back to Welcome</a>
+  </p>
+
+  <script src="../scripts/main.js"></script>
+</body>
+</html>

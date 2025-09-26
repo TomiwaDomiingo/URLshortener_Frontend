@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Home - URL Shortener</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="/static/style.css" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">URL Shortener</div>
+    <nav class="nav">
+      <a href="/welcome.html">Welcome</a>
+      <a href="/login.html">Login</a>
+      <a href="/register.html">Register</a>
+      <a href="/dashboard.html" data-auth="required">Dashboard</a>
+      <a href="/history.html" data-auth="required">History</a>
+    </nav>
+    <div id="accountArea"></div>
+  </header>
+
+  <main class="container">
+    <h1>Home</h1>
+    <p>This is the home page. To use the app, please login or register.</p>
+    <p class="small">Links that require login are hidden until you are signed in.</p>
+  </main>
+
+  <script src="/scripts/main.js"></script>
+</body>
+</html>

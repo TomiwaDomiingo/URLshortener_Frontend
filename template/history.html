@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>History - URL Shortener</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="/static/style.css" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">URL Shortener</div>
+    <nav class="nav">
+      <a href="/welcome.html">Welcome</a>
+      <a href="/index.html">Home</a>
+      <a href="/dashboard.html" data-auth="required">Dashboard</a>
+    </nav>
+    <div id="accountArea"></div>
+  </header>
+
+  <main class="container">
+    <h1>Your URL History</h1>
+    <div class="row">
+      <button id="refreshHistory">Refresh</button>
+    </div>
+    <div id="historyList" class="list">Loading...</div>
+  </main>
+
+  <script src="/scripts/main.js"></script>
+  <script>
+    // Redirect to welcome if not authenticated
+    requireAuth();
+  </script>
+</body>
+</html>

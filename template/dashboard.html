@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard - URL Shortener</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="/static/style.css" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">URL Shortener</div>
+    <nav class="nav">
+      <a href="/welcome.html">Welcome</a>
+      <a href="/index.html">Home</a>
+      <a href="/history.html" data-auth="required">History</a>
+    </nav>
+    <div id="accountArea"></div>
+  </header>
+
+  <main class="container">
+    <h1>Dashboard</h1>
+
+    <h2>Create Short URL</h2>
+    <form id="shortenForm" class="form">
+      <label for="originalUrl">Original URL (include http:// or https://)</label>
+      <input id="originalUrl" type="url" placeholder="https://example.com" required>
+      <button type="submit">Shorten</button>
+    </form>
+    <div id="shortenMessage" class="message"></div>
+  </main>
+
+  <script src="/scripts/main.js"></script>
+  <script>
+    // Redirect to welcome if not authenticated
+    requireAuth();
+  </script>
+</body>
+</html>
